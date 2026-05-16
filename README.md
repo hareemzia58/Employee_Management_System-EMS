@@ -25,6 +25,33 @@ The **Employee Department Management System** is a full-featured web application
 | **Full Database View** | Joined view of employees with department information |
 
 ---
+*Dashboard*
+
+<img width="2205" height="1273" alt="image" src="https://github.com/user-attachments/assets/f73d88d2-e875-4241-8b79-fa435787ab8d" />
+
+*Manage Employees*
+
+<img width="2210" height="1278" alt="image" src="https://github.com/user-attachments/assets/bececf59-f74d-42a2-9824-c3c50557dd7b" />
+
+*Manage Departments*
+
+<img width="2212" height="1270" alt="image" src="https://github.com/user-attachments/assets/7e24a3b7-f62e-40b6-abd1-73c7fe575bdd" />
+
+*View Tables*
+
+<img width="2213" height="1276" alt="image" src="https://github.com/user-attachments/assets/d8921667-66ab-4085-9162-41a545a3ae64" />
+
+*View Database*
+
+<img width="2197" height="1267" alt="image" src="https://github.com/user-attachments/assets/be7afe77-5d1d-4b6b-9f1b-0b095d634874" />
+
+*View Employee Profiles*
+
+<img width="954" height="911" alt="image" src="https://github.com/user-attachments/assets/aa9d8462-cefe-4a21-ab89-372cfb97a1c0" />
+
+*View Salary Grades*
+
+<img width="2177" height="1257" alt="image" src="https://github.com/user-attachments/assets/6e889b23-6da5-4a8a-8fb3-1e394b9cdf8b" />
 
 ## Features
 
